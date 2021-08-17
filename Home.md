@@ -1,5 +1,5 @@
-Welcome to the miniFOC wiki, You can click the link in the directory to enter the corresponding page<br>
-欢迎来到miniFOC的wiki页面，你可以通过点击目录中的链接进入相应页面。<br>
+Welcome to the miniFOC wiki, You can click the link in the directory to enter the corresponding page. We suggest that you start with the *Manufacture Guide* and continue to read the following learning chapters and transplantation chapters after making the minifoc demonstration circuit.<br>
+欢迎来到miniFOC的wiki页面，你可以通过点击目录中的链接进入相应页面。我们建议您先从*制造指南*开始阅读，在动手做出miniFOC示范电路之后再继续阅读接下来的学习章节和移植章节。<br>
 
 ### Getting Start 入门指南
 
