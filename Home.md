@@ -1,2 +1,17 @@
-Welcome to the miniFOC wiki!<br>
-欢迎来到miniFOC的wiki页面！
+Welcome to the miniFOC wiki, You can click the link in the directory to enter the corresponding page<br>
+欢迎来到miniFOC的wiki页面，你可以通过点击目录中的链接进入相应页面。<br>
+
+### Getting Start 入门指南
+
+* [Manufacture Guide](https://github.com/ZhuYanzhen1/miniFOC/wiki/Manufacture-Guide) / [制造指南](https://github.com/ZhuYanzhen1/miniFOC/wiki/%E5%88%B6%E9%80%A0%E6%8C%87%E5%8D%97)
+* [Compile Guide]() / [固件编译指南]()
+
+### Learning Guide 学习指南
+
+* [Learning Circuit]() / [电路学习](https://github.com/ZhuYanzhen1/miniFOC/wiki/%E7%94%B5%E8%B7%AF%E5%AD%A6%E4%B9%A0)
+* [Learning Program]() / [程序学习]()
+
+### Migration Guide 移植指南
+
+* [Program Migration Guide]() / [程序移植指南]()
+* [Circuit Migration Guide]() / [电路移植指南]()
