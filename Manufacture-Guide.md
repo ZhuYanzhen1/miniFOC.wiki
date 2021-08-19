@@ -8,6 +8,12 @@ First, you need to download this warehouse locally. You can [click here](https:/
 $ git clone --depth 1 git@github.com:ZhuYanzhen1/miniFOC.git
 ```
 
+If you are in China and do not have a ladder, you can use git tool to enter the following command to clone the repository:
+
+```bash
+$ git clone --depth 1 git@gitee.com:zhuyanzhen1/mini-foc.git
+```
+
 After the warehouse prompt has been downloaded, you can start the next steps. In this section, we will mainly use the files in the manufacture folder.
 
 ***
