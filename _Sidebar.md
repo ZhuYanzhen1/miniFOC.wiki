@@ -6,7 +6,7 @@
 
 ## Learning Guide 学习指南
 
-* [Learning Circuit]() / [电路学习](https://github.com/ZhuYanzhen1/miniFOC/wiki/%E7%94%B5%E8%B7%AF%E5%AD%A6%E4%B9%A0)
+* [Learning Circuit](https://github.com/ZhuYanzhen1/miniFOC/wiki/Learning-Circuit) / [电路学习](https://github.com/ZhuYanzhen1/miniFOC/wiki/%E7%94%B5%E8%B7%AF%E5%AD%A6%E4%B9%A0)
 * [Learning Program]() / [程序学习]()
 
 ## Migration Guide 移植指南
