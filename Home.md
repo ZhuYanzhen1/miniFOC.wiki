@@ -17,7 +17,7 @@ Welcome to the miniFOC wiki, You can click the link in the directory to enter th
 * [Program Migration Guide]() / [程序移植指南]()
 * [Circuit Migration Guide]() / [电路移植指南]()
 
-### Others / 其它
+### Others 其它
 
 * [Become Collaborators]() / [成为贡献者]()
 * [About]() / [关于]()
