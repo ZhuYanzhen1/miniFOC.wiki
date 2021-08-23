@@ -1,5 +1,6 @@
 ## Getting Start 入门指南
 
+* [Project Overview](https://github.com/ZhuYanzhen1/miniFOC/wiki/Project-Overview) / [项目总览](https://github.com/ZhuYanzhen1/miniFOC/wiki/%E9%A1%B9%E7%9B%AE%E6%80%BB%E8%A7%88)
 * [Manufacture Guide](https://github.com/ZhuYanzhen1/miniFOC/wiki/Manufacture-Guide) / [制造指南](https://github.com/ZhuYanzhen1/miniFOC/wiki/%E5%88%B6%E9%80%A0%E6%8C%87%E5%8D%97)
 * [Compile Guide]() / [固件编译指南]()
 
