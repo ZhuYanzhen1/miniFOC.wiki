@@ -1,6 +1,6 @@
 ### Preface
 
-&nbsp;&nbsp;&nbsp;&nbsp;This project is an open source derivative version of the FOC driver developed by the author during his sophomore robomaster mecha masters. It has the characteristics of low cost and high performance of the original driver. This project uses LCEDA to draw schematic and PCB, and uses gcc-arm-none-eabi compilation tool chain to realize firmware compilation. These tools adopt free or open source licenses and can work across platforms.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;This project is an open source derivative version of the FOC driver developed when the author participated in the [Robomaster competition](https://www.robomaster.com/en-US) in his second year of university. It has the characteristics of low cost and high performance of the original driver. This project uses LCEDA to draw schematic and PCB, and uses gcc-arm-none-eabi compilation tool chain to realize firmware compilation. These tools adopt free or open source licenses and can work across platforms.<br>
 
 ### Resources Introduction
 
