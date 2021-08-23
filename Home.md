@@ -1,8 +1,9 @@
-Welcome to the miniFOC wiki, You can click the link in the directory to enter the corresponding page. We suggest that you start with the *Manufacture Guide* and continue to read the following learning chapters and transplantation chapters after making the minifoc demonstration circuit.<br>
-欢迎来到miniFOC的wiki页面，你可以通过点击目录中的链接进入相应页面。我们建议您先从*制造指南*开始阅读，在动手做出miniFOC示范电路之后再继续阅读接下来的学习章节和移植章节。<br>
+Welcome to the miniFOC wiki, You can click the link in the directory to enter the corresponding page. We suggest that you start with the **Project Overview** and continue to read the following learning chapters and transplantation chapters after making the minifoc demonstration circuit.<br>
+欢迎来到miniFOC的wiki页面，你可以通过点击目录中的链接进入相应页面。我们建议您先从**项目总览**开始阅读，在动手做出miniFOC示范电路之后再继续阅读接下来的学习章节和移植章节。<br>
 
 ### Getting Start 入门指南
 
+* [Project Overview](https://github.com/ZhuYanzhen1/miniFOC/wiki/Project-Overview) / [项目总览](https://github.com/ZhuYanzhen1/miniFOC/wiki/%E9%A1%B9%E7%9B%AE%E6%80%BB%E8%A7%88)
 * [Manufacture Guide](https://github.com/ZhuYanzhen1/miniFOC/wiki/Manufacture-Guide) / [制造指南](https://github.com/ZhuYanzhen1/miniFOC/wiki/%E5%88%B6%E9%80%A0%E6%8C%87%E5%8D%97)
 * [Compile Guide]() / [固件编译指南]()
 
