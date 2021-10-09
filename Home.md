@@ -20,4 +20,4 @@
 
 ### Others 其它
 
-* [About&Contributing]() / [关于&贡献者]()
+* [About&Contributing]() / [关于&贡献]()
