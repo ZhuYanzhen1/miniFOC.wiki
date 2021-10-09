@@ -17,5 +17,4 @@
 
 ### Others 其它
 
-* [Become Collaborators]() / [成为贡献者]()
-* [About]() / [关于]()
+* [About&Contributing]() / [关于&贡献]()
