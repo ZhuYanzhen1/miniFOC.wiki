@@ -20,4 +20,4 @@
 
 ### Others 其它
 
-* [About&Contributing]() / [关于&贡献](https://github.com/ZhuYanzhen1/miniFOC/wiki/%E5%85%B3%E4%BA%8E&%E8%B4%A1%E7%8C%AE)
+* [About&Contributing](https://github.com/ZhuYanzhen1/miniFOC/wiki/About&Contributing) / [关于&贡献](https://github.com/ZhuYanzhen1/miniFOC/wiki/%E5%85%B3%E4%BA%8E&%E8%B4%A1%E7%8C%AE)
