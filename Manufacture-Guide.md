@@ -1,17 +1,15 @@
-English/[中文](https://github.com/ZhuYanzhen1/miniFOC/wiki/%E5%88%B6%E9%80%A0%E6%8C%87%E5%8D%97)
-
-In this section, we will tell you in detail how to make a **miniFOC** with all functions according to the open source content in this project.<br>
-First, you need to download this warehouse locally. You can [click here](https://codeload.github.com/ZhuYanzhen1/miniFOC/zip/refs/heads/main)Download or use the GIT tool to enter the following command to clone the repository:
+&nbsp;&nbsp;&nbsp;&nbsp;In this section, we will tell you in detail how to make a **miniFOC** with all functions according to the open source content in this project.<br>
+First, you need to download this warehouse locally. You can [click here](https://codeload.github.com/ZhuYanzhen1/miniFOC/zip/refs/heads/main)Download or use the GIT tool to enter the following command to clone the repository (Do not type the $ sign into the console):
 
 
 ```bash
 $ git clone --depth 1 git@github.com:ZhuYanzhen1/miniFOC.git
 ```
 
-If you are in China and do not have a ladder, you can use git tool to enter the following command to clone the repository:
-
+If you are in China and do not have a VPN, you can try the following method to clone the repository (it may not work, if it does not work, please find a method by yourself):
 ```bash
-$ git clone --depth 1 git@gitee.com:zhuyanzhen1/mini-foc.git
+$ git clone --depth 1 https://github.com.cnpmjs.org/ZhuYanzhen1/miniFOC.git
+$ git clone --depth 1 https://gitclone.com/github.com/ZhuYanzhen1/miniFOC.git
 ```
 
 After the warehouse prompt has been downloaded, you can start the next steps. In this section, we will mainly use the files in the manufacture folder.
@@ -46,3 +44,26 @@ In this step, we will teach you how to use the unit device in [Lichuang mall](ht
 ***
 
 #### Step3 Download firmware
+
+&nbsp;&nbsp;&nbsp;&nbsp;In this step, we will teach you how to use CMSIS-DAP debugger and OpenOCD to burn firmware. If you don’t have a CMSIS-DAP debugger yet, you can use Qinheng’s CH552G to make a CMSIS-DAP debugger according to [tutorial](https://whycan.com/viewtopic.php?id=7003).
+1. Download the firmware. If you need a stable version, please go to [Release Page](https://github.com/ZhuYanzhen1/miniFOC/releases) to download. If you want to try the latest compiled firmware, you can go to [Github Pages](https://zhuyanzhen1.github.io/miniFOC/) download.
+2. Install the CMSIS-DAP driver. Generally, if you use the Windows 10 operating system, the DAP driver will be automatically installed after plugging in the device. If it does not install automatically, please solve it yourself.
+3. Install OpenOCD. Download the latest OpenOCD compressed package [here](https://gnutoolchains.com/arm-eabi/openocd/), unzip it locally and add the absolute path of the **bin folder** under the folder to the system in the PATH environment variable. [How to add to system PATH environment variable? ](https://docs.microsoft.com/zh-cn/previous-versions/office/developer/sharepoint-2010/ee537574(v=office.14))
+4. Modify the \scripts\target\stm32f1x.cfg file in the OpenOCD folder and change "reset_config srst_nogate" on line 70 to "reset_config none". Right-click the Windows icon in the lower left corner and call out Windows Powershell. Enter the following instructions to connect to the microcontroller:
+
+```bash
+> openocd -f interface/cmsis-dap.cfg -f target/stm32f1x.cfg
+```
+
+5. Then call up a Windows Powershell interface and enter the following commands in order to download the firmware (replace xxx.hex with the actual path of the firmware):
+
+```bash
+> telnet localhost 4444
+> reset halt
+> flash probe 0
+> stm32f1x mass_erase 0
+> flash write_bank 0 xxx.hex 0
+> reset run
+```
+
+&nbsp;&nbsp;&nbsp;&nbsp;At this point, the firmware has been burned. At this time, you can directly power on and start running the firmware. It should be noted that <u>the brushless motor used in this firmware is a 2808 BLDC motor with 7 pole pairs and a KV value of 900. Due to the differences in the KV value, number of pole pairs, permanent magnet magnetic field strength, and permanent magnet shape of different motors, we cannot guarantee that the control effect of each motor can reach the same level as our samples. If the control effect is not good, the developer needs to adjust the parameters in the configuration file and rewrite the compiled firmware to find the most suitable value for the motor you choose. </u>
